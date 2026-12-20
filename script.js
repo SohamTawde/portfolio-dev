@@ -23,6 +23,9 @@ for(const button of document.querySelectorAll('.stage')){
     if(button.closest('.flow')){
       images[0].src='assets/workflow.gif';
       images[0].alt='Sample workflow showing the preview, moving receipt PDFs, and undoing those moves';
+    }else if(button.closest('.eats')){
+      images[0].src='assets/urban-service.gif';
+      images[0].alt='Urban Eats owner dashboard, restaurant floor plan and waiter terminal';
     }
     images.forEach(img=>img.loading='eager');
     preview.replaceChildren(...images);

@@ -61,11 +61,13 @@ a svg{transition:transform .24s}
 a:hover svg:has(use[href="#out"]){transform:translate(2px,-2px)}
 .project{display:grid;grid-template-columns:56% 37%;align-items:center;justify-content:space-between;gap:4%}
 .project+.project{margin-top:clamp(65px,9vw,135px)}
-.notes{grid-template-columns:37% 56%}
-.notes .stage{order:2}
+.notes,.eats{grid-template-columns:37% 56%}
+.notes .stage,.eats .stage{order:2}
 .stage{position:relative;aspect-ratio:1.52;display:grid;place-items:center;isolation:isolate;border-radius:21px;overflow:hidden;container-type:inline-size}
 .bridge .stage{background:#9e96ff}
 .notes .stage{background:#ffb58c}
+.eats .stage{background:#ffce59}
+.eats .stage::before{inset:0;background:repeating-conic-gradient(from 15deg at 50% 58%,#fff3aa80 0 10deg,transparent 10deg 20deg)}
 .flow .stage{background:#a1d8d0}
 .stage::before,.stage::after{content:"";position:absolute;z-index:-1}
 .bridge .stage::before{inset:-50%;background:repeating-radial-gradient(circle at 62% 46%,transparent 0 5.9cqw,#fef5ff4a 6cqw 6.24cqw)}
@@ -75,7 +77,7 @@ a:hover svg:has(use[href="#out"]){transform:translate(2px,-2px)}
 .screens img{display:block;width:100%;border-radius:1.5cqw;box-shadow:0 3cqw 6cqw #27163442,0 .4cqw 1cqw #27163420}
 .bridge .screens{width:71%;transform:translateX(-5%) rotate(-3deg)}
 .bridge .phone{position:absolute;bottom:-8%;right:-13%;width:30%;border:.6cqw solid #151225;border-radius:3.6cqw;transform:rotate(10deg)}
-.notes .screens{transform:rotate(3deg)}
+.notes .screens,.eats .screens{transform:rotate(3deg)}
 .flow .screens{transform:rotate(-2deg)}
 .stage:hover .screens{transform:scale(1.065)}
 .bridge .stage:hover .screens{transform:translateX(-6%) scale(1.025)}
@@ -125,7 +127,7 @@ dialog h3{font-size:23px;letter-spacing:-.03em}
 #preview img.phone{width:22%}
 body:has(dialog[open]){overflow:hidden}
 @media(max-width:960px){
- .project,.notes{grid-template-columns:51% 44%}
+ .project,.notes,.eats{grid-template-columns:51% 44%}
  .stage{aspect-ratio:1.15}
  .story p{font-size:16px}
  .story h3{font-size:35px}
@@ -161,8 +163,8 @@ body:has(dialog[open]){overflow:hidden}
  .horizon span{font-size:13px}
  .heading{align-items:start;flex-direction:column;gap:10px;margin-bottom:30px}
  h2{font-size:clamp(38px,10vw,60px)}
- .project,.notes,.about{grid-template-columns:1fr;gap:25px}
- .notes .stage{order:0}
+ .project,.notes,.eats,.about{grid-template-columns:1fr;gap:25px}
+ .notes .stage,.eats .stage{order:0}
  .stage{aspect-ratio:1.45}
  .story h3{margin:8px 0 13px;font-size:37px}
  .story ul{margin:15px 0 19px}
